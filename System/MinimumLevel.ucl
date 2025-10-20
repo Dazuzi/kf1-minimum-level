@@ -1,0 +1,1 @@
+Mutator=(ClassName=MinimumLevel.MinimumLevel,GroupName=KF-MinimumLevel,IconMaterialName=MutatorArt.nosym,FriendlyName=MinimumLevel.MinimumLevel.FriendlyName,Description=MinimumLevel.MinimumLevel.Description,FriendlyName=MinimumLevel.MinimumLevel.FriendlyName,FallbackName="Minimum Level",FallbackDesc="Kicks players who join after a set wave.")
